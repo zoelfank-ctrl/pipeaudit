@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use PipeAudit, please cite the SoftwareX manuscript and the archived release."
+title: "PipeAudit: An open-source Python toolkit for localizing, quantifying, and repairing data leakage in machine-learning pipelines"
+type: software
+authors:
+  - name: "The PipeAudit Authors"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/pipeaudit/pipeaudit"
+keywords:
+  - data leakage
+  - reproducibility
+  - machine-learning pipelines
+  - taint tracking
+  - counterfactual evaluation

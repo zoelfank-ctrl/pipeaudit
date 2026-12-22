@@ -1,0 +1,501 @@
+{
+ "generated_at": "2026-12-22T17:15:27",
+ "tool_version": null,
+ "funnel": {
+  "queries_total": 20,
+  "queries_in_frame": 16,
+  "candidates_after_filters": 598,
+  "candidates_in_frame": 453,
+  "snapshots": 335,
+  "repos_without_license": 184,
+  "scripts_selected": 98,
+  "repos_with_selected_script": 60,
+  "scripts_excluded": 118,
+  "scripts_excluded_by_reason": {
+   "missing_dependency": 110,
+   "network_marked": 8
+  }
+ },
+ "run": {
+  "scripts_audited": 98,
+  "status_counts": {
+   "ok_metric": 24,
+   "missing_dependency": 22,
+   "runtime_error": 17,
+   "ok_no_metric": 9,
+   "missing_data": 25,
+   "timeout": 1
+  },
+  "analysable_scripts": 31,
+  "analysable_repos": 22,
+  "clean_analysable_scripts": 17,
+  "flagged_scripts": 14,
+  "flagged_repos": 9,
+  "flagged_defect_instances": 22,
+  "quantified_ok": 10,
+  "quantified_error": 4
+ },
+ "adjudication": {
+  "TP": {
+   "scripts": 2,
+   "repos": 2,
+   "defect_instances": 3
+  },
+  "TP-dup": {
+   "scripts": 10,
+   "repos": 7,
+   "defect_instances": 13
+  },
+  "FP": {
+   "scripts": 2,
+   "repos": 1,
+   "defect_instances": 6
+  }
+ },
+ "flagged": [
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "script": "decision tree.py",
+   "status": "ok_metric",
+   "defects": 2,
+   "operators": [
+    "StandardScaler L37 (full_data_scaling)",
+    "DecisionTreeClassifier L41 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    2000
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "roc_auc",
+   "metric_value": 0.48252223320158105,
+   "q_status": "ok",
+   "verdict": "TP",
+   "reason": "The script splits by time period (first 2,000 rows train, rest test) and scores the test set correctly at line 55, but then 'evaluates on Year 2' with year2_data = data_set.iloc[:4000] (line 59) and calls predict / predict_proba on it (lines 67-68)."
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "script": "decision2.py",
+   "status": "ok_metric",
+   "defects": 3,
+   "operators": [
+    "StandardScaler L39 (full_data_scaling)",
+    "StandardScaler L40 (full_data_scaling)",
+    "DecisionTreeClassifier L72 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1000,
+    2000
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "accuracy",
+   "metric_value": 0.47758152173913043,
+   "q_status": "ok",
+   "verdict": "FP",
+   "reason": "Rolling-origin (walk-forward) evaluation: the year blocks are disjoint (divide_into_years, chunks of 2,000 rows);"
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "script": "model2.py",
+   "status": "ok_metric",
+   "defects": 3,
+   "operators": [
+    "StandardScaler L40 (full_data_scaling)",
+    "StandardScaler L41 (full_data_scaling)",
+    "LogisticRegression L72 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1000,
+    2000
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "accuracy",
+   "metric_value": 0.5040760869565217,
+   "q_status": "ok",
+   "verdict": "FP",
+   "reason": "Same structure as decision2.py: walk-forward evaluation over disjoint year blocks (train year 1 -> score year 2;"
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "script": "train_heart_model.py",
+   "status": "missing_data",
+   "defects": 2,
+   "operators": [
+    "StandardScaler L40 (full_data_scaling)",
+    "RandomForestClassifier L45 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": null,
+   "metric_value": null,
+   "q_status": "error",
+   "verdict": "TP-dup",
+   "reason": "One test row (of ~184) has the same feature values as a training row in heart.csv (0 fully duplicated rows, so the duplicate differs only in the target column)."
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "script": "train_liver_model.py",
+   "status": "missing_data",
+   "defects": 2,
+   "operators": [
+    "StandardScaler L54 (full_data_scaling)",
+    "GradientBoostingClassifier L67 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    68
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": null,
+   "metric_value": null,
+   "q_status": "error",
+   "verdict": "TP-dup",
+   "reason": "68 unique feature rows of the test split coincide with training rows;"
+  },
+  {
+   "repo": "uzumstanley/ML-Based-House-House-Price-Prediction-Web-App",
+   "script": "MultipleLinearRegression3dcode-1 - app.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "LinearRegression L38 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1202
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "r2",
+   "metric_value": 0.5561828578476065,
+   "q_status": "ok",
+   "verdict": "TP-dup",
+   "reason": "Counterfactual inflation is negligible (Delta = -0.0009), consistent with duplicated predictor rows rather than a leaky transform."
+  },
+  {
+   "repo": "bhanukumardev/health-symptom-predictor",
+   "script": "ml-model/src/train.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "RandomForestClassifier L91 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "accuracy",
+   "metric_value": 0.6666666666666666,
+   "q_status": "ok",
+   "verdict": "TP-dup",
+   "reason": "one of the three test rows duplicates a training row, so removing 'evaluation rows' from the fit changes accuracy from 2/3 to 1.0 (Delta = -0.333) on a three-row test set."
+  },
+  {
+   "repo": "emirhanai/Classification-thanks-to-the-SVM-model-with-7-years-of-ozone-data-with-Machine-Learning",
+   "script": "svm-ozone-linear.py",
+   "status": "runtime_error",
+   "defects": 1,
+   "operators": [
+    "SVC L42 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": null,
+   "metric_value": null,
+   "q_status": "error",
+   "verdict": "TP-dup",
+   "reason": "One test row coincides with a training row on the feature subset used (ozone-data.csv has no fully duplicated rows)."
+  },
+  {
+   "repo": "emirhanai/Classification-thanks-to-the-SVM-model-with-7-years-of-ozone-data-with-Machine-Learning",
+   "script": "svm-ozone-rbf.py",
+   "status": "runtime_error",
+   "defects": 2,
+   "operators": [
+    "PCA L29 (full_data_decomposition)",
+    "SVC L39 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": null,
+   "metric_value": null,
+   "q_status": "error",
+   "verdict": "TP-dup",
+   "reason": "Same single duplicated row as svm-ozone-linear.py."
+  },
+  {
+   "repo": "Aj230910/house-price-prediction-linear-regression",
+   "script": "train_model.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "LinearRegression L40 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    1784
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "r2",
+   "metric_value": 0.5089670075701748,
+   "q_status": "ok",
+   "verdict": "TP-dup",
+   "reason": "The three predictors (bedrooms, bathrooms, sqft_living) are coarse: 84% of the 21,613 rows sit in duplicate feature groups and 1,784 distinct feature vectors occur in both splits."
+  },
+  {
+   "repo": "xdityx/Churn-Mlops-System",
+   "script": "models/train_baseline.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "LogisticRegression L71 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    15
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "roc_auc",
+   "metric_value": 0.8359290473207676,
+   "q_status": "ok",
+   "verdict": "TP-dup",
+   "reason": "After preprocessing, 15 transformed test rows equal transformed training rows because the raw feature matrix has 40 duplicated rows (the public telco-churn data contains exact feature duplicates)."
+  },
+  {
+   "repo": "JAYASIMMA/Student_performance_Prediction",
+   "script": "Decision Tree/desicion_classifier.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "DecisionTreeClassifier L29 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    4
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "accuracy",
+   "metric_value": 0.95,
+   "q_status": "ok",
+   "verdict": "TP-dup",
+   "reason": "4 of the 16 test rows duplicate training rows in an 80-row data set (few discrete features)."
+  },
+  {
+   "repo": "JAYASIMMA/Student_performance_Prediction",
+   "script": "Logistic_regression/Logistic_reg.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "LogisticRegression L29 (full_data_model_fit)"
+   ],
+   "eval_rows_touched": [
+    4
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "accuracy",
+   "metric_value": 0.95,
+   "q_status": "ok",
+   "verdict": "TP-dup",
+   "reason": "same 4 duplicated test rows."
+  },
+  {
+   "repo": "manimozhijeganathan-art/Student-Performance-Prediction-ML",
+   "script": "student_performance.py",
+   "status": "ok_metric",
+   "defects": 1,
+   "operators": [
+    "SimpleImputer L37 (full_data_imputation)"
+   ],
+   "eval_rows_touched": [
+    1269
+   ],
+   "hit_mode": [
+    "hash"
+   ],
+   "metric": "r2",
+   "metric_value": 0.7711538991725619,
+   "q_status": "ok",
+   "verdict": "TP",
+   "reason": "SimpleImputer(strategy='mean') is fitted on the full 6,607-row feature matrix before train_test_split (line 37), so the test rows (1,269) enter the imputation statistics that are then applied to the training data."
+  }
+ ],
+ "clean_analysable": [
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "script": "part-3-classical-ml/17-linear-models/labs/lab_17_4_softmax.py",
+   "status": "ok_metric",
+   "metric": "accuracy",
+   "metric_value": 0.989
+  },
+  {
+   "repo": "Akajiaku11/Air-Quality-Prediction-Model",
+   "script": "Air Quality Prediction.py",
+   "status": "ok_metric",
+   "metric": "mae",
+   "metric_value": 50.006599999999985
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "script": "part-3-classical-ml/18-evaluation/labs/lab_18_3_calibration.py",
+   "status": "runtime_error",
+   "metric": null,
+   "metric_value": null
+  },
+  {
+   "repo": "DeepmindHub/python-",
+   "script": "Ensembled Machine Learning.py",
+   "status": "runtime_error",
+   "metric": null,
+   "metric_value": null
+  },
+  {
+   "repo": "ramandeeprimpy29-rgb/FraudShield",
+   "script": "train_model.py",
+   "status": "ok_metric",
+   "metric": "roc_auc",
+   "metric_value": 0.9248054145516075
+  },
+  {
+   "repo": "sudhanvalabs/mlship",
+   "script": "examples/sklearn_example.py",
+   "status": "ok_metric",
+   "metric": "accuracy",
+   "metric_value": 0.86
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "script": "model.py",
+   "status": "ok_metric",
+   "metric": "roc_auc",
+   "metric_value": 0.5192276021080369
+  },
+  {
+   "repo": "evgpat/streamlit_demo",
+   "script": "model.py",
+   "status": "ok_metric",
+   "metric": "accuracy",
+   "metric_value": 0.9452247191011236
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "script": "train_kidney_model.py",
+   "status": "missing_data",
+   "metric": null,
+   "metric_value": null
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "script": "train_breast_cancer_model.py",
+   "status": "missing_data",
+   "metric": null,
+   "metric_value": null
+  },
+  {
+   "repo": "malhotrabhavyajot/Diabetes_Prediction-Data-Mining-Project",
+   "script": "Decision_Tree_python.py",
+   "status": "ok_metric",
+   "metric": "accuracy",
+   "metric_value": 0.8717948717948718
+  },
+  {
+   "repo": "saksham-AI500/customer-churn-prediction",
+   "script": "src/train.py",
+   "status": "ok_metric",
+   "metric": "roc_auc",
+   "metric_value": 0.8354579621164667
+  },
+  {
+   "repo": "Saurabh8227/diabetes-risk-prediction",
+   "script": "06_tuning_explainability.py",
+   "status": "ok_metric",
+   "metric": "roc_auc",
+   "metric_value": 0.8264814814814815
+  },
+  {
+   "repo": "Rishika-N07/diabetes-prediction",
+   "script": "main.py",
+   "status": "ok_metric",
+   "metric": "accuracy",
+   "metric_value": 0.7077922077922078
+  },
+  {
+   "repo": "justMouad/customer-churn-analysis",
+   "script": "customer_churn_analysis.py",
+   "status": "ok_metric",
+   "metric": "roc_auc",
+   "metric_value": 0.8317362489486964
+  },
+  {
+   "repo": "Kamalishreenethra/X-EDU",
+   "script": "student_ai_project/main.py",
+   "status": "ok_metric",
+   "metric": "accuracy",
+   "metric_value": 0.9113924050632911
+  },
+  {
+   "repo": "Kavinesh-ai/Student-Performance-Prediction-ML-Project-",
+   "script": "Studentperformance.py",
+   "status": "ok_metric",
+   "metric": "r2",
+   "metric_value": 1.0
+  }
+ ],
+ "known_misses": [
+  {
+   "repo": "evgpat/streamlit_demo",
+   "script": "model.py",
+   "status": "ok_metric",
+   "flagged": false,
+   "reason": "No held-out set at all: fit_and_save_model(X_df, y_df) fits a RandomForest on all rows and prints accuracy_score(model.predict(X_df), y_df) on the same rows ('Model accuracy is 0.945')."
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "script": "part-1-foundations/02-linear-algebra/labs/lab_02_3_least_squares.py",
+   "status": "ok_metric",
+   "flagged": false,
+   "reason": "Teaching lab that compares four least-squares solvers and prints training R^2 (score(X_raw, y) after fit(X_raw, y));"
+  }
+ ],
+ "defect_family_counts": {
+  "full_data_scaling": 7,
+  "full_data_model_fit": 13,
+  "full_data_decomposition": 1,
+  "full_data_imputation": 1
+ },
+ "defect_operator_counts": {
+  "StandardScaler": 7,
+  "DecisionTreeClassifier": 3,
+  "LogisticRegression": 3,
+  "RandomForestClassifier": 2,
+  "GradientBoostingClassifier": 1,
+  "LinearRegression": 2,
+  "SVC": 2,
+  "PCA": 1,
+  "SimpleImputer": 1
+ }
+}

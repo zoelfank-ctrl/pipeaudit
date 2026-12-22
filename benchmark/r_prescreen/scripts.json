@@ -1,0 +1,3840 @@
+{
+ "description": "candidate application/teaching scripts selected from pinned repository snapshots",
+ "max_per_repo": 4,
+ "counts": {
+  "repos_with_snapshot": 335,
+  "repos_with_selected_script": 60,
+  "selected_scripts": 98,
+  "excluded_scripts": 118,
+  "excluded_by_reason": {
+   "missing_dependency": 110,
+   "network_marked": 8
+  }
+ },
+ "scripts": [
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-1-foundations/02-linear-algebra/labs/lab_02_3_least_squares.py",
+   "size_bytes": 5013,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/17-linear-models/labs/lab_17_4_softmax.py",
+   "size_bytes": 8764,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/18-evaluation/labs/lab_18_1_splits_cv.py",
+   "size_bytes": 8833,
+   "imports": [
+    "numpy",
+    "scipy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/18-evaluation/labs/lab_18_3_calibration.py",
+   "size_bytes": 11807,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pathlib",
+    "scipy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "yaswanthpalaghat/Disease-prediction-using-Machine-Learning",
+   "rel": "clean_code.py",
+   "size_bytes": 10806,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn",
+    "tkinter"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Akajiaku11/Air-Quality-Prediction-Model",
+   "rel": "Air Quality Prediction.py",
+   "size_bytes": 2049,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "hachure-ai/Lattice",
+   "rel": "examples/01_quickstart.py",
+   "size_bytes": 1620,
+   "imports": [
+    "lattice",
+    "numpy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "hachure-ai/Lattice",
+   "rel": "examples/04_model_selection.py",
+   "size_bytes": 1077,
+   "imports": [
+    "lattice",
+    "numpy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "hachure-ai/Lattice",
+   "rel": "examples/05_permutation_importance.py",
+   "size_bytes": 1844,
+   "imports": [
+    "argparse",
+    "lattice",
+    "numpy",
+    "pathlib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "hachure-ai/Lattice",
+   "rel": "examples/08_binary_decision_threshold.py",
+   "size_bytes": 1770,
+   "imports": [
+    "argparse",
+    "lattice",
+    "pathlib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "pfnet-research/autogbt-alt",
+   "rel": "example/boston.py",
+   "size_bytes": 712,
+   "imports": [
+    "argparse",
+    "autogbt",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "pfnet-research/autogbt-alt",
+   "rel": "example/breast_cancer.py",
+   "size_bytes": 709,
+   "imports": [
+    "argparse",
+    "autogbt",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "pfnet-research/autogbt-alt",
+   "rel": "example/custom_objective.py",
+   "size_bytes": 930,
+   "imports": [
+    "autogbt",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "madman-bob/Smart-Fruit",
+   "rel": "smart_fruit/model.py",
+   "size_bytes": 4642,
+   "imports": [
+    "pandas",
+    "sklearn",
+    "smart_fruit"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "LocalCascadeEnsemble/LCE",
+   "rel": "examples/lceclassifier_iris.py",
+   "size_bytes": 756,
+   "imports": [
+    "lce",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "LocalCascadeEnsemble/LCE",
+   "rel": "examples/lceregressor_diabetes.py",
+   "size_bytes": 765,
+   "imports": [
+    "lce",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "LocalCascadeEnsemble/LCE",
+   "rel": "examples/lceregressor_missing_diabetes.py",
+   "size_bytes": 1069,
+   "imports": [
+    "lce",
+    "numpy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "cystanford/Titanic_Data",
+   "rel": "titanic_analysis.py",
+   "size_bytes": 1761,
+   "imports": [
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "tanmayJivnani/Sign-Language-to-Text-and-Speech",
+   "rel": "trainClassifier.py",
+   "size_bytes": 713,
+   "imports": [
+    "numpy",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "tilakkm20225-maker/Neuro-Symbolic-AI-for-Automated-Cyber-Threat-Intelligence-Generation",
+   "rel": "Neu_Syn/NEU_SYM .py/model_comparison (1).py",
+   "size_bytes": 1055,
+   "imports": [
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "tilakkm20225-maker/Neuro-Symbolic-AI-for-Automated-Cyber-Threat-Intelligence-Generation",
+   "rel": "Neu_Syn/NEU_SYM .py/train_model (1).py",
+   "size_bytes": 1179,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Rakesh-b002/SNN_IDS",
+   "rel": "src/evaluate.py",
+   "size_bytes": 18239,
+   "imports": [
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "sklearn",
+    "spike_encoder",
+    "sys",
+    "time",
+    "tqdm",
+    "train_stdp",
+    "warnings"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "andreArtelt/ceml",
+   "rel": "docs/examples/sklearn_plausible_counterfactual.py",
+   "size_bytes": 4244,
+   "imports": [
+    "ceml",
+    "matplotlib",
+    "numpy",
+    "random",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "DeepmindHub/python-",
+   "rel": "Boosting.py",
+   "size_bytes": 2086,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "sklearn",
+    "time"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "DeepmindHub/python-",
+   "rel": "Ensembled Machine Learning.py",
+   "size_bytes": 4031,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "DeepmindHub/python-",
+   "rel": "Machine Learning Algos.py",
+   "size_bytes": 3252,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "DeepmindHub/python-",
+   "rel": "Multinomial Regression.py",
+   "size_bytes": 761,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "maha309/fraud_detection",
+   "rel": "train.py",
+   "size_bytes": 1572,
+   "imports": [
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "examples/01_iris_classification.py",
+   "size_bytes": 623,
+   "imports": [
+    "neural_trees",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "examples/04_decision_boundary.py",
+   "size_bytes": 1837,
+   "imports": [
+    "matplotlib",
+    "neural_trees",
+    "numpy",
+    "pathlib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "neural_trees/audit.py",
+   "size_bytes": 24632,
+   "imports": [
+    "__future__",
+    "dataclasses",
+    "datetime",
+    "hashlib",
+    "json",
+    "numpy",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "typing"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AmirhosseinHonardoust/AI-Productivity-Tracker",
+   "rel": "src/train_regression.py",
+   "size_bytes": 4352,
+   "imports": [
+    "__future__",
+    "argparse",
+    "features",
+    "joblib",
+    "logging",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "sqlite3",
+    "typing",
+    "utils"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AmirhosseinHonardoust/Customer-Churn-Prediction",
+   "rel": "src/train_models.py",
+   "size_bytes": 13293,
+   "imports": [
+    "__future__",
+    "argparse",
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn",
+    "utils"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "ramandeeprimpy29-rgb/FraudShield",
+   "rel": "train_model.py",
+   "size_bytes": 6278,
+   "imports": [
+    "joblib",
+    "json",
+    "os",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AmirhosseinHonardoust/Financial-Fraud-Risk-Engine",
+   "rel": "src/evaluate.py",
+   "size_bytes": 12713,
+   "imports": [
+    "__future__",
+    "config",
+    "csv",
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "threshold_policy",
+    "validation"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AmirhosseinHonardoust/Financial-Fraud-Risk-Engine",
+   "rel": "src/train_model.py",
+   "size_bytes": 3061,
+   "imports": [
+    "__future__",
+    "config",
+    "features",
+    "joblib",
+    "json",
+    "pandas",
+    "sklearn",
+    "validation"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "MDVR9980/advanced-house-regression",
+   "rel": "train_model.py",
+   "size_bytes": 533,
+   "imports": [
+    "joblib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "sudhanvalabs/mlship",
+   "rel": "examples/sklearn_example.py",
+   "size_bytes": 2164,
+   "imports": [
+    "joblib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Hassanmahmood4/PriceNest",
+   "rel": "train.py",
+   "size_bytes": 2179,
+   "imports": [
+    "data_loader",
+    "joblib",
+    "numpy",
+    "os",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "rajeshreddyellenki-web/retail-churn-prediction",
+   "rel": "retail_churn_prediction_project/retail_churn_prediction.py",
+   "size_bytes": 8551,
+   "imports": [
+    "argparse",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "rel": "decision tree.py",
+   "size_bytes": 4142,
+   "imports": [
+    "main",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "rel": "decision2.py",
+   "size_bytes": 4582,
+   "imports": [
+    "main",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "rel": "model.py",
+   "size_bytes": 4338,
+   "imports": [
+    "main",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "rel": "model2.py",
+   "size_bytes": 4836,
+   "imports": [
+    "main",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "emirhanai/Covid-19-Mu-Variant-B.1.621-Prediction-and-Classification-Artificial-Intelligence-Machine-Learning",
+   "rel": "mu-variant-machine-learning.py",
+   "size_bytes": 5278,
+   "imports": [
+    "matplotlib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "ashishT1712/Data-Mining-Student-Performance",
+   "rel": "knn.py",
+   "size_bytes": 1446,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "ashishT1712/Data-Mining-Student-Performance",
+   "rel": "naiv.py",
+   "size_bytes": 2709,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "ashishT1712/Data-Mining-Student-Performance",
+   "rel": "svm1.py",
+   "size_bytes": 1275,
+   "imports": [
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "parthsompura/Disease-prediction-using-Machine-Learning",
+   "rel": "disease_predictor.py",
+   "size_bytes": 10793,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn",
+    "tkinter"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "evgpat/streamlit_demo",
+   "rel": "model.py",
+   "size_bytes": 2313,
+   "imports": [
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "rel": "train_breast_cancer_model.py",
+   "size_bytes": 2643,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "rel": "train_heart_model.py",
+   "size_bytes": 1631,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "rel": "train_kidney_model.py",
+   "size_bytes": 2786,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "yashrajagawane/multiple-disease-prediction-system",
+   "rel": "train_liver_model.py",
+   "size_bytes": 2169,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "uzumstanley/ML-Based-House-House-Price-Prediction-Web-App",
+   "rel": "MultipleLinearRegression3dcode-1 - app.py",
+   "size_bytes": 1888,
+   "imports": [
+    "matplotlib",
+    "mpl_toolkits",
+    "numpy",
+    "pandas",
+    "pickle",
+    "scipy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Saurabh8227/diabetes-risk-prediction",
+   "rel": "06_tuning_explainability.py",
+   "size_bytes": 2351,
+   "imports": [
+    "config",
+    "joblib",
+    "matplotlib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "bhanukumardev/health-symptom-predictor",
+   "rel": "ml-model/src/train.py",
+   "size_bytes": 4846,
+   "imports": [
+    "joblib",
+    "json",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "emirhanai/Classification-thanks-to-the-SVM-model-with-7-years-of-ozone-data-with-Machine-Learning",
+   "rel": "svm-ozone-linear.py",
+   "size_bytes": 2803,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "emirhanai/Classification-thanks-to-the-SVM-model-with-7-years-of-ozone-data-with-Machine-Learning",
+   "rel": "svm-ozone-rbf.py",
+   "size_bytes": 2520,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pylab",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "malhotrabhavyajot/Diabetes_Prediction-Data-Mining-Project",
+   "rel": "Decision_Tree_python.py",
+   "size_bytes": 1896,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "saksham-AI500/customer-churn-prediction",
+   "rel": "src/train.py",
+   "size_bytes": 2106,
+   "imports": [
+    "joblib",
+    "os",
+    "sklearn",
+    "src",
+    "sys"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "subhadipml/California-Housing-Price-Prediction",
+   "rel": "CaliforniaHousingPricePrediction.py",
+   "size_bytes": 6089,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "SFitz911/Ai_Gmail_ManagerV3",
+   "rel": "smart_learning_classifier.py",
+   "size_bytes": 18179,
+   "imports": [
+    "datetime",
+    "json",
+    "numpy",
+    "pandas",
+    "pickle",
+    "sklearn",
+    "sqlite3",
+    "time"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "SFitz911/Ai_Gmail_ManagerV3",
+   "rel": "old_versions/ml_email_classifier.py",
+   "size_bytes": 9537,
+   "imports": [
+    "datetime",
+    "joblib",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "justMouad/customer-churn-analysis",
+   "rel": "customer_churn_analysis.py",
+   "size_bytes": 21720,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "scipy",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "saratbanik/Predict-House-Price",
+   "rel": "train_model.py",
+   "size_bytes": 6344,
+   "imports": [
+    "__future__",
+    "argparse",
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Aj230910/house-price-prediction-linear-regression",
+   "rel": "train_model.py",
+   "size_bytes": 1385,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "fcanbekli/Titanic-Machine-Learning-from-Disaster",
+   "rel": "titanic.py",
+   "size_bytes": 1575,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Aadhi07-git/churn-prediction-analysis",
+   "rel": "churn_prediction.py",
+   "size_bytes": 2240,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AtaForouzesh/Customer-Churn-Prediction-Evaluating-Multiple-Classification-Models",
+   "rel": "models/Decesion Tree.py",
+   "size_bytes": 883,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AtaForouzesh/Customer-Churn-Prediction-Evaluating-Multiple-Classification-Models",
+   "rel": "models/KNN.py",
+   "size_bytes": 898,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AtaForouzesh/Customer-Churn-Prediction-Evaluating-Multiple-Classification-Models",
+   "rel": "models/Logistic Regression.py",
+   "size_bytes": 903,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "AtaForouzesh/Customer-Churn-Prediction-Evaluating-Multiple-Classification-Models",
+   "rel": "models/Naive Bayes.py",
+   "size_bytes": 840,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "CoreyLeath-code/Disease_Prediction_Capstone",
+   "rel": "src/train.py",
+   "size_bytes": 1040,
+   "imports": [
+    "joblib",
+    "sklearn",
+    "src"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "DanroyMwangi/ChurnIQ",
+   "rel": "retrain_models.py",
+   "size_bytes": 6272,
+   "imports": [
+    "joblib",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Manirider/Customer-Churn-Prediction-Api",
+   "rel": "app/model.py",
+   "size_bytes": 6237,
+   "imports": [
+    "datetime",
+    "joblib",
+    "json",
+    "logging",
+    "pandas",
+    "pathlib",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Rishika-N07/diabetes-prediction",
+   "rel": "main.py",
+   "size_bytes": 2960,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "anitya690/Student-Performance-Prediction",
+   "rel": "student_performance_prediction.py",
+   "size_bytes": 6924,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "asad-gillani/creditwise-loan-system",
+   "rel": "src/train.py",
+   "size_bytes": 10191,
+   "imports": [
+    "__future__",
+    "argparse",
+    "joblib",
+    "logging",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "src",
+    "sys"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "nsrawat0333/House_Price_Prediction",
+   "rel": "src/models/train_evaluate.py",
+   "size_bytes": 6001,
+   "imports": [
+    "joblib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "xdityx/Churn-Mlops-System",
+   "rel": "models/train.py",
+   "size_bytes": 1601,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "xdityx/Churn-Mlops-System",
+   "rel": "models/train_baseline.py",
+   "size_bytes": 2479,
+   "imports": [
+    "json",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "ATUL-SHARMA1215/Loan-Eligibility-Predictor",
+   "rel": "train_model.py",
+   "size_bytes": 3509,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pickle",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "JiajunGuo1027/AI-Driven-Student-Performance-Prediction-and-Analysis-of-Influencing-Factors",
+   "rel": "code/EnsembleModel.py",
+   "size_bytes": 4838,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "JiajunGuo1027/AI-Driven-Student-Performance-Prediction-and-Analysis-of-Influencing-Factors",
+   "rel": "code/LinearRegression.py",
+   "size_bytes": 3992,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "JiajunGuo1027/AI-Driven-Student-Performance-Prediction-and-Analysis-of-Influencing-Factors",
+   "rel": "code/RandomForest.py",
+   "size_bytes": 4127,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kamalishreenethra/X-EDU",
+   "rel": "core_model.py",
+   "size_bytes": 15443,
+   "imports": [
+    "datetime",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pickle",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kamalishreenethra/X-EDU",
+   "rel": "main.py",
+   "size_bytes": 15698,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kamalishreenethra/X-EDU",
+   "rel": "student_ai_project/core_model.py",
+   "size_bytes": 15443,
+   "imports": [
+    "datetime",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pickle",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kamalishreenethra/X-EDU",
+   "rel": "student_ai_project/main.py",
+   "size_bytes": 15698,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "JAYASIMMA/Student_performance_Prediction",
+   "rel": "Classifier_perform.py",
+   "size_bytes": 1198,
+   "imports": [
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "JAYASIMMA/Student_performance_Prediction",
+   "rel": "Decision Tree/desicion_classifier.py",
+   "size_bytes": 1200,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "JAYASIMMA/Student_performance_Prediction",
+   "rel": "Logistic_regression/Logistic_reg.py",
+   "size_bytes": 1229,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "Kavinesh-ai/Student-Performance-Prediction-ML-Project-",
+   "rel": "Studentperformance.py",
+   "size_bytes": 739,
+   "imports": [
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "abhigyan02/HousePrice",
+   "rel": "LinearRegression.py",
+   "size_bytes": 1113,
+   "imports": [
+    "math",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "dealip/house_price_prediction",
+   "rel": "src/model_trainer.py",
+   "size_bytes": 3991,
+   "imports": [
+    "numpy",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "manimozhijeganathan-art/Student-Performance-Prediction-ML",
+   "rel": "student_performance.py",
+   "size_bytes": 2099,
+   "imports": [
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  },
+  {
+   "repo": "mokeddembillel/Student-Performance-Prediction",
+   "rel": "Student_Performance_Prediction.py",
+   "size_bytes": 9081,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": false
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "ClimbsRocks/machineJS",
+   "rel": "pySetup/training.py",
+   "size_bytes": 11867,
+   "imports": [
+    "csv",
+    "extendedTrainingList",
+    "joblib",
+    "json",
+    "logging",
+    "makeBigClassifiers",
+    "makeClassifiers",
+    "numpy",
+    "os",
+    "paramMakers",
+    "randomizedSearchList",
+    "scipy",
+    "sendMessages",
+    "sklearn",
+    "sys",
+    "time",
+    "warnings"
+   ],
+   "missing": [
+    "extendedTrainingList",
+    "makeBigClassifiers",
+    "makeClassifiers",
+    "paramMakers",
+    "randomizedSearchList",
+    "sendMessages"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "chenkkkk/User-loan-risk-prediction",
+   "rel": "stacking.py",
+   "size_bytes": 10420,
+   "imports": [
+    "datetime",
+    "heamy",
+    "lightgbm",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "heamy",
+    "lightgbm",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "chenkkkk/User-loan-risk-prediction",
+   "rel": "model1/stacking.py",
+   "size_bytes": 10188,
+   "imports": [
+    "datetime",
+    "heamy",
+    "lightgbm",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "heamy",
+    "lightgbm",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "justxor/pythonroamap2026",
+   "rel": "templates/ml-starter/src/ml_starter/train.py",
+   "size_bytes": 1555,
+   "imports": [
+    "lightgbm",
+    "ml_starter",
+    "mlflow",
+    "pathlib",
+    "sklearn",
+    "typer"
+   ],
+   "missing": [
+    "lightgbm",
+    "ml_starter",
+    "mlflow",
+    "typer"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "xuhongzuo/outlier-interpretation",
+   "rel": "eval/evaluation_od.py",
+   "size_bytes": 6848,
+   "imports": [
+    "ast",
+    "config",
+    "eval",
+    "numpy",
+    "os",
+    "pandas",
+    "pyod",
+    "sklearn",
+    "tqdm"
+   ],
+   "missing": [
+    "pyod"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "xuhongzuo/outlier-interpretation",
+   "rel": "model_iml/Anchor.py",
+   "size_bytes": 2081,
+   "imports": [
+    "alibi",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "tqdm"
+   ],
+   "missing": [
+    "alibi"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "xuhongzuo/outlier-interpretation",
+   "rel": "model_iml/IntGrad.py",
+   "size_bytes": 2882,
+   "imports": [
+    "alibi",
+    "numpy",
+    "sklearn",
+    "tensorflow"
+   ],
+   "missing": [
+    "alibi",
+    "tensorflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "xuhongzuo/outlier-interpretation",
+   "rel": "model_iml/LIME.py",
+   "size_bytes": 1729,
+   "imports": [
+    "lime",
+    "math",
+    "numpy",
+    "sklearn",
+    "tqdm"
+   ],
+   "missing": [
+    "lime"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "xuhongzuo/outlier-interpretation",
+   "rel": "model_iml/SHAP.py",
+   "size_bytes": 3585,
+   "imports": [
+    "math",
+    "numpy",
+    "random",
+    "shap",
+    "sklearn"
+   ],
+   "missing": [
+    "shap"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/16-learning-problem/labs/lab_16_1_framing_baselines.py",
+   "size_bytes": 6193,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pathlib",
+    "shop",
+    "sklearn",
+    "sys"
+   ],
+   "missing": [
+    "shop"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/20-trees-ensembles/labs/lab_20_3_boosting.py",
+   "size_bytes": 11314,
+   "imports": [
+    "json",
+    "numpy",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/20-trees-ensembles/labs/lab_20_4_gbdt_practice.py",
+   "size_bytes": 15666,
+   "imports": [
+    "catboost",
+    "lightgbm",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "tempfile",
+    "time",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/22-practical-workflow/labs/lab_22_1_features_pipelines.py",
+   "size_bytes": 10441,
+   "imports": [
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pickle",
+    "shop",
+    "sklearn",
+    "sys"
+   ],
+   "missing": [
+    "shop"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/22-practical-workflow/labs/lab_22_2_hpo.py",
+   "size_bytes": 7840,
+   "imports": [
+    "numpy",
+    "optuna",
+    "os",
+    "sklearn",
+    "time",
+    "warnings"
+   ],
+   "missing": [
+    "optuna"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-3-classical-ml/22-practical-workflow/labs/lab_22_3_interpretability.py",
+   "size_bytes": 9624,
+   "imports": [
+    "itertools",
+    "math",
+    "numpy",
+    "os",
+    "shap",
+    "sklearn"
+   ],
+   "missing": [
+    "shap"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-4-deep-learning/30-representation-learning/labs/lab_30_1_self_supervised.py",
+   "size_bytes": 10968,
+   "imports": [
+    "numpy",
+    "pathlib",
+    "shapes",
+    "sklearn",
+    "sys",
+    "time",
+    "torch"
+   ],
+   "missing": [
+    "shapes",
+    "torch"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-4-deep-learning/31-generative-models/labs/lab_31_1_autoencoders_vae.py",
+   "size_bytes": 10461,
+   "imports": [
+    "numpy",
+    "sklearn",
+    "time",
+    "torch"
+   ],
+   "missing": [
+    "torch"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "BlueRingsLabs/no-shortcuts",
+   "rel": "part-8-mlops/50-testing-cicd-deployment/labs/lab_50_1_testing_ml.py",
+   "size_bytes": 7993,
+   "imports": [
+    "hypothesis",
+    "numpy",
+    "sklearn"
+   ],
+   "missing": [
+    "hypothesis"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "CDonnerer/xgboost-distribution",
+   "rel": "examples/experiments.py",
+   "size_bytes": 12539,
+   "imports": [
+    "argparse",
+    "dataclasses",
+    "datetime",
+    "functools",
+    "glob",
+    "logging",
+    "ngboost",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "requests",
+    "scipy",
+    "shutil",
+    "sklearn",
+    "sqlalchemy",
+    "sys",
+    "tempfile",
+    "time",
+    "xgboost",
+    "xgboost_distribution",
+    "zipfile"
+   ],
+   "missing": [
+    "ngboost",
+    "requests",
+    "sqlalchemy",
+    "xgboost"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "aldengolab/fake-news-detection",
+   "rel": "pipeline/model.py",
+   "size_bytes": 11347,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "os",
+    "pdb",
+    "random",
+    "scipy",
+    "sklearn",
+    "transform_features"
+   ],
+   "missing": [
+    "transform_features"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "CuteChibiko/TalkingData",
+   "rel": "scripts/model_lib.py",
+   "size_bytes": 14296,
+   "imports": [
+    "gc",
+    "keras",
+    "lib_util",
+    "lightgbm",
+    "numpy",
+    "os",
+    "pandas",
+    "random",
+    "sklearn",
+    "sys"
+   ],
+   "missing": [
+    "keras",
+    "lib_util",
+    "lightgbm"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "ErikThiart/ai-stock-dashboard",
+   "rel": "stock_dashboard.py",
+   "size_bytes": 30976,
+   "imports": [
+    "datetime",
+    "numpy",
+    "pandas",
+    "plotly",
+    "sklearn",
+    "streamlit",
+    "warnings",
+    "yfinance"
+   ],
+   "missing": [
+    "plotly",
+    "streamlit",
+    "yfinance"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "hachure-ai/Lattice",
+   "rel": "src/lattice/prediction/multilabel.py",
+   "size_bytes": 10661,
+   "imports": [
+    "__future__",
+    "_sklearn",
+    "collections",
+    "numpy",
+    "scipy",
+    "sklearn",
+    "typing"
+   ],
+   "missing": [
+    "_sklearn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "hachure-ai/Lattice",
+   "rel": "src/lattice/prediction/multioutput.py",
+   "size_bytes": 10650,
+   "imports": [
+    "__future__",
+    "_sklearn",
+    "collections",
+    "numpy",
+    "sklearn",
+    "sys",
+    "typing"
+   ],
+   "missing": [
+    "_sklearn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "pfnet-research/autogbt-alt",
+   "rel": "benchmark/main.py",
+   "size_bytes": 3732,
+   "imports": [
+    "argparse",
+    "autogbt",
+    "dataset",
+    "lightgbm",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "time",
+    "xgboost"
+   ],
+   "missing": [
+    "dataset",
+    "lightgbm",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Priyabrata017/Crop-prediction-using-Machine-Learning",
+   "rel": "Crop_pred.py",
+   "size_bytes": 2324,
+   "imports": [
+    "firebase",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [
+    "firebase"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "mlfoundations/tableshift",
+   "rel": "scripts/train_catboost_optuna.py",
+   "size_bytes": 5065,
+   "imports": [
+    "argparse",
+    "catboost",
+    "logging",
+    "numpy",
+    "optuna",
+    "os",
+    "pandas",
+    "sklearn",
+    "tableshift"
+   ],
+   "missing": [
+    "catboost",
+    "optuna"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "mlfoundations/tableshift",
+   "rel": "tableshift/models/expgrad.py",
+   "size_bytes": 4326,
+   "imports": [
+    "fairlearn",
+    "pandas",
+    "ray",
+    "sklearn",
+    "typing",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "fairlearn",
+    "ray",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "mlfoundations/tableshift",
+   "rel": "tableshift/models/ray_utils.py",
+   "size_bytes": 25815,
+   "imports": [
+    "dataclasses",
+    "fairlearn",
+    "functools",
+    "gc",
+    "logging",
+    "numpy",
+    "os",
+    "pandas",
+    "psutil",
+    "ray",
+    "re",
+    "sklearn",
+    "tableshift",
+    "torch",
+    "typing"
+   ],
+   "missing": [
+    "fairlearn",
+    "ray",
+    "torch"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Expert610/LoanIQ-Smart-Loan-Approval-System",
+   "rel": "ml_model/train_model.py",
+   "size_bytes": 8610,
+   "imports": [
+    "argparse",
+    "imblearn",
+    "joblib",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "pchukwuemeka424/MediPredict-Nigeria-AI-Powered-Disease-Prediction-System",
+   "rel": "disease_prediction_model.py",
+   "size_bytes": 12547,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pickle",
+    "re",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "LocalCascadeEnsemble/LCE",
+   "rel": "lce/_lcetree.py",
+   "size_bytes": 75859,
+   "imports": [
+    "_catboost",
+    "_lightgbm",
+    "_xgboost",
+    "joblib",
+    "numpy",
+    "sklearn"
+   ],
+   "missing": [
+    "_catboost",
+    "_lightgbm",
+    "_xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Okes2024/Air-Quality-Index-Prediction-Using-ML-and-IoT-Sensor-Data",
+   "rel": "air_quality_iot_ml.py",
+   "size_bytes": 9340,
+   "imports": [
+    "datetime",
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [
+    "openpyxl"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "xiaogp/customer_churn_prediction",
+   "rel": "GBDT/python/churn_xgb.py",
+   "size_bytes": 2321,
+   "imports": [
+    "pandas",
+    "pickle",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "neelindresh/pymlpipe",
+   "rel": "automl.py",
+   "size_bytes": 23401,
+   "imports": [
+    "catboost",
+    "itertools",
+    "lightgbm",
+    "numpy",
+    "pandas",
+    "pymlpipe",
+    "sklearn",
+    "tqdm",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "pymlpipe",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "justmarkham/python-data-science-workshop",
+   "rel": "sklearn_machine_learning.py",
+   "size_bytes": 1092,
+   "imports": [
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "Harita27/cattlex",
+   "rel": "ml/scripts/train_models.py",
+   "size_bytes": 16755,
+   "imports": [
+    "app",
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "sys",
+    "time"
+   ],
+   "missing": [
+    "app",
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Okes2024/A-hybrid-AI-model-integrating-LSTM-XGBoost-and-K-means-for-interpretable-prediction-_-clustering",
+   "rel": "Water_Quality_ML_Analysis.py",
+   "size_bytes": 4228,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "tensorflow",
+    "xgboost"
+   ],
+   "missing": [
+    "seaborn",
+    "tensorflow",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "StatguyUser/TextFeatureSelection",
+   "rel": "src/TextFeatureSelection.py",
+   "size_bytes": 78072,
+   "imports": [
+    "MetaHeuristicsFS",
+    "collections",
+    "gc",
+    "nltk",
+    "numpy",
+    "os",
+    "pandas",
+    "pickle",
+    "random",
+    "re",
+    "sklearn",
+    "sys",
+    "time",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "MetaHeuristicsFS",
+    "nltk",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "StatguyUser/TextFeatureSelection",
+   "rel": "build/lib/TextFeatureSelection.py",
+   "size_bytes": 78072,
+   "imports": [
+    "MetaHeuristicsFS",
+    "collections",
+    "gc",
+    "nltk",
+    "numpy",
+    "os",
+    "pandas",
+    "pickle",
+    "random",
+    "re",
+    "sklearn",
+    "sys",
+    "time",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "MetaHeuristicsFS",
+    "nltk",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "RussanaMary/Fraud-Detection",
+   "rel": "Fraud.py",
+   "size_bytes": 30587,
+   "imports": [
+    "collections",
+    "datetime",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "textwrap",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Jeyabalan1304/CATTLEX",
+   "rel": "ml/scripts/train_models.py",
+   "size_bytes": 16755,
+   "imports": [
+    "app",
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "sys",
+    "time"
+   ],
+   "missing": [
+    "app",
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "andreArtelt/ceml",
+   "rel": "docs/examples/keras_tensorflow.py",
+   "size_bytes": 2398,
+   "imports": [
+    "ceml",
+    "numpy",
+    "sklearn",
+    "tensorflow"
+   ],
+   "missing": [
+    "tensorflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "LOVE-DOCTOR/MultiTrain",
+   "rel": "MultiTrain/utils/utils.py",
+   "size_bytes": 75055,
+   "imports": [
+    "MultiTrain",
+    "catboost",
+    "copy",
+    "lightgbm",
+    "logging",
+    "numpy",
+    "pandas",
+    "platform",
+    "sklearn",
+    "time",
+    "typing",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Sanjeevaraya0815/Heart-Disease-Prediction",
+   "rel": "utils/models.py",
+   "size_bytes": 8899,
+   "imports": [
+    "joblib",
+    "numpy",
+    "os",
+    "pandas",
+    "shap",
+    "sklearn",
+    "streamlit",
+    "xgboost"
+   ],
+   "missing": [
+    "shap",
+    "streamlit",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "lampts/wsdm19cup",
+   "rel": "solution/train_predict_trees_batch1.py",
+   "size_bytes": 25379,
+   "imports": [
+    "catboost",
+    "collections",
+    "distance",
+    "fuzzywuzzy",
+    "gc",
+    "jieba",
+    "json",
+    "lightgbm",
+    "networkx",
+    "numpy",
+    "pandas",
+    "re",
+    "scipy",
+    "sklearn",
+    "string",
+    "time"
+   ],
+   "missing": [
+    "catboost",
+    "distance",
+    "fuzzywuzzy",
+    "jieba",
+    "lightgbm",
+    "networkx"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "lampts/wsdm19cup",
+   "rel": "solution/train_predict_trees_batch2.py",
+   "size_bytes": 26795,
+   "imports": [
+    "collections",
+    "distance",
+    "fuzzywuzzy",
+    "gc",
+    "jieba",
+    "json",
+    "lightgbm",
+    "networkx",
+    "numpy",
+    "pandas",
+    "re",
+    "scipy",
+    "sklearn",
+    "string",
+    "time"
+   ],
+   "missing": [
+    "distance",
+    "fuzzywuzzy",
+    "jieba",
+    "lightgbm",
+    "networkx"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "lampts/wsdm19cup",
+   "rel": "solution/train_predict_trees_batch3.py",
+   "size_bytes": 22336,
+   "imports": [
+    "codecs",
+    "collections",
+    "distance",
+    "fuzzywuzzy",
+    "gc",
+    "jieba",
+    "json",
+    "keras",
+    "lightgbm",
+    "multiprocess",
+    "networkx",
+    "numpy",
+    "pandas",
+    "re",
+    "scipy",
+    "sklearn",
+    "string",
+    "time"
+   ],
+   "missing": [
+    "distance",
+    "fuzzywuzzy",
+    "jieba",
+    "keras",
+    "lightgbm",
+    "multiprocess",
+    "networkx"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "DeepmindHub/python-",
+   "rel": "Neural Networks for Regression.py",
+   "size_bytes": 9461,
+   "imports": [
+    "keras",
+    "lasagne",
+    "matplotlib",
+    "nolearn",
+    "numpy",
+    "pandas",
+    "scipy",
+    "sklearn",
+    "statsmodels",
+    "theano"
+   ],
+   "missing": [
+    "keras",
+    "lasagne",
+    "nolearn",
+    "statsmodels",
+    "theano"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "benchmarks/cart_init.py",
+   "size_bytes": 5159,
+   "imports": [
+    "__future__",
+    "argparse",
+    "joblib",
+    "json",
+    "neural_trees",
+    "numpy",
+    "os",
+    "pathlib",
+    "rakipler",
+    "sklearn",
+    "sys",
+    "time",
+    "torch"
+   ],
+   "missing": [
+    "rakipler",
+    "torch"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "benchmarks/esik.py",
+   "size_bytes": 4321,
+   "imports": [
+    "joblib",
+    "json",
+    "kanit",
+    "neural_trees",
+    "numpy",
+    "os",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "sys",
+    "time",
+    "torch",
+    "xgboost"
+   ],
+   "missing": [
+    "kanit",
+    "torch",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "benchmarks/kanit.py",
+   "size_bytes": 13781,
+   "imports": [
+    "__future__",
+    "argparse",
+    "catboost",
+    "joblib",
+    "json",
+    "lightgbm",
+    "neural_trees",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "subprocess",
+    "sys",
+    "time",
+    "torch",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "torch",
+    "xgboost"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "views/model.py",
+   "size_bytes": 13280,
+   "imports": [
+    "neural_trees",
+    "numpy",
+    "pandas",
+    "playground",
+    "plotly",
+    "sklearn",
+    "streamlit"
+   ],
+   "missing": [
+    "plotly",
+    "streamlit"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "views/yourdata.py",
+   "size_bytes": 18014,
+   "imports": [
+    "numpy",
+    "pandas",
+    "playground",
+    "plotly",
+    "scipy",
+    "sklearn",
+    "streamlit",
+    "time"
+   ],
+   "missing": [
+    "plotly",
+    "streamlit"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "cases/credit-default/esik.py",
+   "size_bytes": 15000,
+   "imports": [
+    "catboost",
+    "itertools",
+    "joblib",
+    "json",
+    "neural_trees",
+    "numpy",
+    "os",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "sys",
+    "time",
+    "torch",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "torch",
+    "xgboost"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "cases/credit-default/run.py",
+   "size_bytes": 17321,
+   "imports": [
+    "__future__",
+    "joblib",
+    "json",
+    "neural_trees",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "pickle",
+    "scipy",
+    "sklearn",
+    "sys",
+    "time",
+    "torch",
+    "xgboost"
+   ],
+   "missing": [
+    "torch",
+    "xgboost"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "cgrtml/neural-trees",
+   "rel": "cases/german-credit/run.py",
+   "size_bytes": 19513,
+   "imports": [
+    "__future__",
+    "json",
+    "lightgbm",
+    "neural_trees",
+    "numpy",
+    "onnx",
+    "onnxruntime",
+    "os",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "sklearn",
+    "time",
+    "torch",
+    "xgboost"
+   ],
+   "missing": [
+    "lightgbm",
+    "onnx",
+    "onnxruntime",
+    "torch",
+    "xgboost"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "raviprakash11/CreditCardFraudDetectionSystem",
+   "rel": "FraudDetection.py",
+   "size_bytes": 2878,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scipy",
+    "seaborn",
+    "sklearn",
+    "sys"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "jahnavik186/Healthcare-AI-Assistant-for-Early-Disease-Screening",
+   "rel": "chat_bot.py",
+   "size_bytes": 8254,
+   "imports": [
+    "csv",
+    "numpy",
+    "pandas",
+    "pyttsx3",
+    "re",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "pyttsx3"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "API-Imperfect/nextgenbank-fastapi",
+   "rel": "backend/app/core/ml/training.py",
+   "size_bytes": 10763,
+   "imports": [
+    "backend",
+    "datetime",
+    "matplotlib",
+    "mlflow",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn",
+    "sqlmodel",
+    "typing",
+    "uuid"
+   ],
+   "missing": [
+    "mlflow",
+    "sqlmodel"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Data-Science-Operations-Pipeline-Lab",
+   "rel": "data_science.py",
+   "size_bytes": 21762,
+   "imports": [
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "KwangSun-Ryu/ADMET-AGI-Toxicity-Converter--",
+   "rel": "tox_prediction.py",
+   "size_bytes": 10273,
+   "imports": [
+    "catboost",
+    "glob",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "wangchen1ren/Titanic",
+   "rel": "03_skflow.py",
+   "size_bytes": 1255,
+   "imports": [
+    "data_processing",
+    "pandas",
+    "sklearn",
+    "tensorflow"
+   ],
+   "missing": [
+    "tensorflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "AmirhosseinHonardoust/Sentiment-Analysis-NLP",
+   "rel": "src/train_nlp.py",
+   "size_bytes": 8862,
+   "imports": [
+    "argparse",
+    "joblib",
+    "json",
+    "logging",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "sklearn",
+    "utils",
+    "wordcloud"
+   ],
+   "missing": [
+    "wordcloud"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "AswinKumar10/HousePricePrediction",
+   "rel": "HousePrice.py",
+   "size_bytes": 1351,
+   "imports": [
+    "math",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Emilien-mipt/titanic-package",
+   "rel": "titanic_model/train_pipeline.py",
+   "size_bytes": 2637,
+   "imports": [
+    "config",
+    "logging",
+    "pathlib",
+    "pipeline",
+    "processing",
+    "sklearn",
+    "titanic_model"
+   ],
+   "missing": [
+    "config",
+    "pipeline",
+    "processing"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "rel": "no-time-model.py",
+   "size_bytes": 4321,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scipy",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+   "rel": "test.py",
+   "size_bytes": 6107,
+   "imports": [
+    "datetime",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "abhiverse01/titanic_project",
+   "rel": "index.py",
+   "size_bytes": 12639,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "re",
+    "seaborn",
+    "sklearn",
+    "tensorflow",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn",
+    "tensorflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "anandsuraj/churn-prediction-ml-pipeline",
+   "rel": "src/build_model.py",
+   "size_bytes": 9372,
+   "imports": [
+    "argparse",
+    "datetime",
+    "glob",
+    "joblib",
+    "mlflow",
+    "os",
+    "pandas",
+    "sklearn",
+    "typing",
+    "utils"
+   ],
+   "missing": [
+    "mlflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "harshuv10/HousePricePrediction",
+   "rel": "HousePrice.py",
+   "size_bytes": 1351,
+   "imports": [
+    "math",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Lovely9899/Student-Performance-Analysis-and-Prediction",
+   "rel": "ca2 report.py",
+   "size_bytes": 4008,
+   "imports": [
+    "dtale",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "dtale",
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "AlkaSingh2912/Telecom-Customer-Churn-Prediction-",
+   "rel": "churnproject.py",
+   "size_bytes": 5596,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "KumudRanjan4295/Liver_Disease_Prediction_Using_Machine_Learning",
+   "rel": "Project (Indian Liver Patient).py",
+   "size_bytes": 7353,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "ashishT1712/Data-Mining-Student-Performance",
+   "rel": "finaldecisiontree.py",
+   "size_bytes": 2829,
+   "imports": [
+    "graphviz",
+    "pandas",
+    "sklearn",
+    "time"
+   ],
+   "missing": [
+    "graphviz"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "rtflynn/Heart-Disease-Model",
+   "rel": "main.py",
+   "size_bytes": 6148,
+   "imports": [
+    "keras",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "statistics",
+    "tensorflow"
+   ],
+   "missing": [
+    "keras",
+    "tensorflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Nuwantha/HousePricePredictionKaggle",
+   "rel": "Algorithms/Ensemble/ensemble_stacking.py",
+   "size_bytes": 6228,
+   "imports": [
+    "datetime",
+    "numpy",
+    "pandas",
+    "scipy",
+    "sklearn",
+    "time",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Nuwantha/HousePricePredictionKaggle",
+   "rel": "Algorithms/Gradient Boosting/gradient_boosting.py",
+   "size_bytes": 3280,
+   "imports": [
+    "datetime",
+    "numpy",
+    "pandas",
+    "scipy",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Nuwantha/HousePricePredictionKaggle",
+   "rel": "Algorithms/Random Forest/RandomForest.py",
+   "size_bytes": 3882,
+   "imports": [
+    "datetime",
+    "numpy",
+    "pandas",
+    "scipy",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "zainsiddiqui/Predicting-Survival-on-Titanic-with-Machine-Learning-and-Graphical-User-Interface",
+   "rel": "machineLearningModels.py",
+   "size_bytes": 6556,
+   "imports": [
+    "dataPreprocessing",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "re",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "PengInGitHub/Machine_Learning_Challenge_PaiPaiDai_Creidt_Scoring",
+   "rel": "ppd/mboost.py",
+   "size_bytes": 8324,
+   "imports": [
+    "config",
+    "datetime",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "config",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "PengInGitHub/Machine_Learning_Challenge_PaiPaiDai_Creidt_Scoring",
+   "rel": "ppd/mboost_thread.py",
+   "size_bytes": 1365,
+   "imports": [
+    "config",
+    "os",
+    "sklearn",
+    "sys",
+    "threading"
+   ],
+   "missing": [
+    "config"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "HilalGozutok/House_Price_Prediction",
+   "rel": "HOUSE_PRICE_PREDICTION.py",
+   "size_bytes": 17633,
+   "imports": [
+    "catboost",
+    "helpers",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pickle",
+    "seaborn",
+    "sklearn",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "helpers",
+    "lightgbm",
+    "seaborn",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "emirhanai/AID362-Bioassay-Classification-and-Regression-Neuronal-Network-and-Extra-Tree-with-Machine-Learnin",
+   "rel": "bio-chemist-lab-machine-learning-project.py",
+   "size_bytes": 5766,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "plotly",
+    "pylab",
+    "sklearn"
+   ],
+   "missing": [
+    "plotly"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "jason-learn/WSDM-KKBoxs-Churn-Prediction-Challenge",
+   "rel": "src/xgboost_gridsearch.py",
+   "size_bytes": 4540,
+   "imports": [
+    "datetime",
+    "gc",
+    "pandas",
+    "sklearn",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "sehidesena/ChurnPilot",
+   "rel": "backend/app/ml/train.py",
+   "size_bytes": 10706,
+   "imports": [
+    "__future__",
+    "app",
+    "dataclasses",
+    "datetime",
+    "joblib",
+    "json",
+    "logging",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "shap",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "app",
+    "shap",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "KarimLulu/mlops-loan-prediction",
+   "rel": "prediction_service/estimator.py",
+   "size_bytes": 2065,
+   "imports": [
+    "lightgbm",
+    "logging",
+    "mlflow",
+    "numpy",
+    "pandas",
+    "prediction_service",
+    "sklearn"
+   ],
+   "missing": [
+    "lightgbm",
+    "mlflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "awslabs/sagemaker-churn-prediction-text",
+   "rel": "sagemaker_notebook_instance/containers/model/entry_point.py",
+   "size_bytes": 10898,
+   "imports": [
+    "argparse",
+    "joblib",
+    "json",
+    "numpy",
+    "os",
+    "pathlib",
+    "sentence_transformers",
+    "sklearn",
+    "sys"
+   ],
+   "missing": [
+    "sentence_transformers"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "codebugged/Titanic",
+   "rel": "Titanic Kaggle Problem/titanic/Code.py",
+   "size_bytes": 39252,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "sreeyapinisetti/student-performance-prediction",
+   "rel": "python spyder p.py",
+   "size_bytes": 10439,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "dayL-W/Diabetes-prediction",
+   "rel": "3_linear_model.py",
+   "size_bytes": 2609,
+   "imports": [
+    "datetime",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pickle",
+    "pylab",
+    "sklearn",
+    "time"
+   ],
+   "missing": [
+    "lightgbm"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "ianychoi/MLFlow-101",
+   "rel": "ML/mlflow_tracking.py",
+   "size_bytes": 2459,
+   "imports": [
+    "collections",
+    "mlflow",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [
+    "mlflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "sayinumutsayin/Customer_Churn",
+   "rel": "TELCO churn/libraries/model.py",
+   "size_bytes": 1521,
+   "imports": [
+    "catboost",
+    "sklearn",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Anjelo-Sherin/customer-churn-predictor",
+   "rel": "src/model_trainer.py",
+   "size_bytes": 21113,
+   "imports": [
+    "__future__",
+    "joblib",
+    "json",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "src",
+    "time",
+    "typing",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "CagriKaradeniz/Feature-Engineering-and-Modeling",
+   "rel": "Utils_cagri.py",
+   "size_bytes": 26353,
+   "imports": [
+    "Utils_cagri",
+    "catboost",
+    "lightgbm",
+    "matplotlib",
+    "mlxtend",
+    "numpy",
+    "pandas",
+    "random",
+    "scipy",
+    "seaborn",
+    "sklearn",
+    "sqlite3",
+    "statsmodels",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "mlxtend",
+    "seaborn",
+    "statsmodels",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Samyuktha-Varsha/Loan-Default-Prediction",
+   "rel": "loan_default_prediction.py",
+   "size_bytes": 8664,
+   "imports": [
+    "matplotlib",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "codelones/titanic-survival-prediction",
+   "rel": "notebooks/titanic_analysis.py",
+   "size_bytes": 12595,
+   "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "craw-daddy/House-Prices",
+   "rel": "prep.py",
+   "size_bytes": 1680,
+   "imports": [
+    "dill",
+    "gzip",
+    "numpy",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [
+    "dill"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "roissyahf/mlops-loan-approval",
+   "rel": "model/modelling_refactor.py",
+   "size_bytes": 7247,
+   "imports": [
+    "dagshub",
+    "dotenv",
+    "joblib",
+    "matplotlib",
+    "mlflow",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "scipy",
+    "seaborn",
+    "shap",
+    "sklearn",
+    "warnings",
+    "xgboost"
+   ],
+   "missing": [
+    "dagshub",
+    "dotenv",
+    "mlflow",
+    "seaborn",
+    "shap",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "roissyahf/mlops-loan-approval",
+   "rel": "model/modelling_tuning.py",
+   "size_bytes": 8249,
+   "imports": [
+    "dagshub",
+    "dotenv",
+    "joblib",
+    "matplotlib",
+    "mlflow",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "dagshub",
+    "dotenv",
+    "mlflow",
+    "seaborn",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "CoreyLeath-code/Disease_Prediction_Capstone",
+   "rel": "train.py",
+   "size_bytes": 4012,
+   "imports": [
+    "lightgbm",
+    "mlflow",
+    "pathlib",
+    "sklearn",
+    "src",
+    "xgboost",
+    "yaml"
+   ],
+   "missing": [
+    "lightgbm",
+    "mlflow",
+    "xgboost",
+    "yaml"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Zorrat/Diabetes-Prediction-models-comparison-with-Gui",
+   "rel": "final.py",
+   "size_bytes": 5166,
+   "imports": [
+    "PyQt5",
+    "keras",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "tensorflow",
+    "warnings"
+   ],
+   "missing": [
+    "PyQt5",
+    "keras",
+    "tensorflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "ahmedshahriar/Telco-Customer-Churn-Prediction-Streamlit-App",
+   "rel": "app.py",
+   "size_bytes": 11480,
+   "imports": [
+    "base64",
+    "catboost",
+    "gc",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "streamlit",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "streamlit",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "divanshusingh-ds/customer-churn-ml",
+   "rel": "app.py",
+   "size_bytes": 31170,
+   "imports": [
+    "joblib",
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "shap",
+    "sklearn",
+    "streamlit"
+   ],
+   "missing": [
+    "shap",
+    "streamlit"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "jiniyu/telco-churn-prediction",
+   "rel": "src/churn_analysis.py",
+   "size_bytes": 23776,
+   "imports": [
+    "imblearn",
+    "json",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "magictalent/house-price-prediction",
+   "rel": "califo.py",
+   "size_bytes": 6084,
+   "imports": [
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "shap",
+    "sklearn",
+    "tensorflow"
+   ],
+   "missing": [
+    "shap",
+    "tensorflow"
+   ],
+   "net_marked": true,
+   "reason": "network_marked"
+  },
+  {
+   "repo": "msmetinsimsek/Telco_Customer_Churn_Feature_Engineering",
+   "rel": "Telco_Customer_Churn_Feature_Engineering_proje.py",
+   "size_bytes": 12346,
+   "imports": [
+    "catboost",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "catboost",
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "rafiul254/HousePricePrediction",
+   "rel": "house_price_prediction.py",
+   "size_bytes": 11043,
+   "imports": [
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "toxicbishop/Customer-Behavior-Analysis-Power-BI",
+   "rel": "ml/train_churn.py",
+   "size_bytes": 12503,
+   "imports": [
+    "joblib",
+    "matplotlib",
+    "mlflow",
+    "numpy",
+    "os",
+    "pandas",
+    "seaborn",
+    "sklearn",
+    "warnings"
+   ],
+   "missing": [
+    "mlflow",
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Dima806/customer_churn_prediction",
+   "rel": "src/models/tune.py",
+   "size_bytes": 10982,
+   "imports": [
+    "json",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "src",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Gayathri-varsha/Loan-approval-prediction-system",
+   "rel": "loan_prediction.py",
+   "size_bytes": 8630,
+   "imports": [
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "seaborn",
+    "sklearn"
+   ],
+   "missing": [
+    "seaborn"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "abdulrahmanzahir/House-Price-Prediction",
+   "rel": "src/train.py",
+   "size_bytes": 2725,
+   "imports": [
+    "mlflow",
+    "os",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [
+    "mlflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "abdulrahmanzahir/House-Price-Prediction",
+   "rel": "src/tune.py",
+   "size_bytes": 3191,
+   "imports": [
+    "hyperopt",
+    "mlflow",
+    "os",
+    "pandas",
+    "sklearn"
+   ],
+   "missing": [
+    "hyperopt",
+    "mlflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "enesbol/House-Price-Prediction",
+   "rel": "HousePriceXGB.py",
+   "size_bytes": 11118,
+   "imports": [
+    "cufflinks",
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scipy",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "cufflinks",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "nitish9413/CALIFORNIA-HOUSING-PRICE-PREDICTION",
+   "rel": "housing/entity/model_factory.py",
+   "size_bytes": 17673,
+   "imports": [
+    "cmath",
+    "collections",
+    "housing",
+    "importlib",
+    "numpy",
+    "os",
+    "pyexpat",
+    "sklearn",
+    "sys",
+    "typing",
+    "yaml"
+   ],
+   "missing": [
+    "yaml"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "ugursaricam/house-price-prediction",
+   "rel": "house_price_prediction.py",
+   "size_bytes": 9628,
+   "imports": [
+    "catboost",
+    "helper_functions",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scipy",
+    "seaborn",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "catboost",
+    "lightgbm",
+    "seaborn",
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "JAYASIMMA/Student_performance_Prediction",
+   "rel": "XGBooster/booster_algo.py",
+   "size_bytes": 1608,
+   "imports": [
+    "joblib",
+    "pandas",
+    "sklearn",
+    "xgboost"
+   ],
+   "missing": [
+    "xgboost"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  },
+  {
+   "repo": "Naveen-Kumar2006/HOUSE_PRICE_PREDICTION",
+   "rel": "train_model.py",
+   "size_bytes": 4832,
+   "imports": [
+    "joblib",
+    "logging",
+    "mlflow",
+    "numpy",
+    "pandas",
+    "sklearn",
+    "time"
+   ],
+   "missing": [
+    "mlflow"
+   ],
+   "net_marked": false,
+   "reason": "missing_dependency"
+  }
+ ]
+}

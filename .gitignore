@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+
+# audit artefacts written by the CLI / CI
+pipeaudit_scan.json
+pipeaudit_scan.md
+pipeaudit_quantify.json
+repaired*.py
+*_repaired.py
+
+# LeakBench S-stratum cases are regenerated deterministically
+# (`python -m benchmark.leakbench generate --out benchmark`) and not tracked
+benchmark/cases/

@@ -1,0 +1,91 @@
+{
+  "tool": {
+    "name": "PipeAudit",
+    "version": "0.1.0"
+  },
+  "script": "C:\\Users\\Frank\\WorkBuddy\\2026-12-20-13-34-24\\PipeAudit\\examples\\highdim_leak.py",
+  "static": {
+    "script": "C:\\Users\\Frank\\WorkBuddy\\2026-12-20-13-34-24\\PipeAudit\\examples\\highdim_leak.py",
+    "split_style": "index",
+    "candidates": [
+      {
+        "operator": "SelectKBest",
+        "method": "fit",
+        "family": "full_data_feature_selection",
+        "family_label": "Full-data feature selection",
+        "severity": "high",
+        "line": 55,
+        "end_line": 55,
+        "arg_sources": [
+          "X",
+          "y"
+        ],
+        "arg_states": [
+          "FULL",
+          "FULL"
+        ],
+        "reason": "SelectKBest.fit is fitted on the full data set (training and evaluation rows); statistics estimated from evaluation rows reach model fitting.",
+        "confidence": "high",
+        "repairable": true,
+        "repair_note": "refit the operator on training rows only"
+      }
+    ],
+    "uncovered": [],
+    "evaluation_sites": [
+      {
+        "line": 60,
+        "metric_func": "roc_auc_score",
+        "y_true_state": "TEST"
+      }
+    ],
+    "warnings": []
+  },
+  "runtime": {
+    "executed": true,
+    "seed": 0,
+    "metric": "roc_auc",
+    "metric_value": 0.787037,
+    "n_evaluated_rows": 36,
+    "eval_calls": [
+      {
+        "operator": "LogisticRegression",
+        "n_rows": 36,
+        "mode": "id"
+      },
+      {
+        "operator": "LogisticRegression",
+        "n_rows": 36,
+        "mode": "id"
+      }
+    ],
+    "fit_events": 3,
+    "clean_fit_events": 2,
+    "defects": [
+      {
+        "id": "D1",
+        "operator": "SelectKBest",
+        "method": "fit",
+        "family": "full_data_feature_selection",
+        "family_label": "Full-data feature selection",
+        "severity": "high",
+        "file": "examples\\highdim_leak.py",
+        "line": 55,
+        "n_fit_rows": 120,
+        "n_eval_rows_touched": 36,
+        "occurrences": 1,
+        "hit_mode": "id",
+        "confirmed": true,
+        "source": "runtime+static",
+        "auto_repair_available": true,
+        "reason": "SelectKBest.fit is fitted on the full data set (training and evaluation rows); statistics estimated from evaluation rows reach model fitting."
+      }
+    ],
+    "unconfirmed_static_candidates": []
+  },
+  "summary": {
+    "static_candidates": 1,
+    "uncovered_operators": 0,
+    "confirmed_defects": 1,
+    "highest_severity": "high"
+  }
+}

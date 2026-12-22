@@ -1,0 +1,123 @@
+{
+  "protocol": "Every script flagged by PipeAudit in the R-stratum prescreen was read by a human adjudicator (source + data). A flagged fit event counts as a true positive (TP) when the rows it consumed are rows on which the script itself computes a reported evaluation metric. It is TP-dup when the overlap exists only because the data set contains feature rows that are identical between the training and the evaluation split (no code-level leakage). It is FP when the overlap is an artefact of the tool's global evaluation-set definition. Scripts with no held-out rows at all are outside the contamination criterion and are listed as known misses.",
+  "verdicts": {
+    "TP": "Confirmed leakage: the evaluation rows (rows the script scores) were consumed by a fit call.",
+    "TP-dup": "Overlap caused by identical feature rows shared by the train and evaluation splits (data-level duplication, no code-level leakage).",
+    "FP": "False positive: overlap is an artefact of the global evaluation-row set (rolling-origin reuse across models, dead-end transform).",
+    "MISS": "Known limitation: a script with no held-out split (fit and score on the same rows) that the runtime contamination criterion deliberately does not flag."
+  },
+  "scripts": [
+    {
+      "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+      "rel": "decision tree.py",
+      "verdict": "TP",
+      "reason": "The script splits by time period (first 2,000 rows train, rest test) and scores the test set correctly at line 55, but then 'evaluates on Year 2' with year2_data = data_set.iloc[:4000] (line 59) and calls predict / predict_proba on it (lines 67-68). That evaluation set contains the 2,000 training rows, so the 'Year 2' ROC-AUC printed at line 74 is computed on rows the scaler and the tree were fitted on. The flagged fit events (StandardScaler line 37, DecisionTreeClassifier line 41, 2,000 rows touched each) are the training-side events; the root cause is the evaluation call at line 67.",
+      "evidence": "decision tree.py L27 split_by_time_period -> train[:2000]/test[2000:]; L37 scaler.fit_transform(x_resampled); L41 decision_tree.fit(...); L59 year2_data = data_set.iloc[:4000]; L67 decision_tree.predict(year2_features_scaled); L74 roc_auc_score(year2_target, y_pred_proba_year2)."
+    },
+    {
+      "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+      "rel": "decision2.py",
+      "verdict": "FP",
+      "reason": "Rolling-origin (walk-forward) evaluation: the year blocks are disjoint (divide_into_years, chunks of 2,000 rows); the year-1 model is scored on year 2 (line 61) and the year-2 model is then trained on year 2 (line 72) and scored on year 3 (line 75). Using last period's evaluation block as this period's training data is standard walk-forward validation, not leakage. PipeAudit unions the evaluation rows of all models and all times into one global set, so the year-2 fit at line 72 intersects the year-2 rows scored at line 61. The two flagged scalers (lines 39-40) fit the year-2 / year-3 feature blocks, but their output is passed only to explore_correlations (heatmaps) and never to a model.",
+      "evidence": "decision2.py L26 divide_into_years(data_set); L39-40 normalise_scale(year2_features)/normalise_scale(year3_features) -> L44-47 explore_correlations; L61 predict(x_2); L72 fit(x_2,y_2); L75 predict(x_3)."
+    },
+    {
+      "repo": "Kanjo-Elkamira-Ndi/Churn-Prediction-Model-Lab-2-",
+      "rel": "model2.py",
+      "verdict": "FP",
+      "reason": "Same structure as decision2.py: walk-forward evaluation over disjoint year blocks (train year 1 -> score year 2; train year 2 -> score year 3), plus two dead-end scalers fitted on the year-2 / year-3 feature blocks that only feed correlation heatmaps. The flagged LogisticRegression fit at line 72 overlaps the year-2 rows scored by the year-1 model at line 61 because the evaluation set is the union over the whole run. Sibling script model.py, which evaluates on data_set.iloc[2000:4000] instead of a rolling re-fit, is correctly not flagged.",
+      "evidence": "model2.py L27 divide_into_years; L40-41 normalise_scale(year2/year3 features); L61 predict(x_2); L72 fit(x_2,y_2); L75 predict(x_3); compare model.py L66 year2_data = data_set.iloc[2000:4000] (clean, 0 defects)."
+    },
+    {
+      "repo": "yashrajagawane/multiple-disease-prediction-system",
+      "rel": "train_heart_model.py",
+      "verdict": "TP-dup",
+      "reason": "Standard train_test_split followed by scaler.fit(X_train) and predict(X_test): the protocol is correct. One test row (of ~184) has the same feature values as a training row in heart.csv (0 fully duplicated rows, so the duplicate differs only in the target column). Hash-based overlap from data-level duplication, not from code. (The script later fails on a missing CSV, which is why its status is missing_data.)",
+      "evidence": "train_heart_model.py L40 X_train = scaler.fit_transform(X_train); L45 model.fit(X_train, y_train); flagged event eval_rows_touched=1, hit_mode=hash."
+    },
+    {
+      "repo": "yashrajagawane/multiple-disease-prediction-system",
+      "rel": "train_liver_model.py",
+      "verdict": "TP-dup",
+      "reason": "Correct split/protocol. 68 unique feature rows of the test split coincide with training rows; Liver.csv contains 13 exact duplicate rows and further feature-only duplicates on the columns used. Data-level duplication.",
+      "evidence": "train_liver_model.py L54 scaler.fit_transform(X_train); L67 GradientBoostingClassifier.fit; flagged events eval_rows_touched=68 (unique hashes), hit_mode=hash; Liver.csv 13 duplicated rows."
+    },
+    {
+      "repo": "uzumstanley/ML-Based-House-House-Price-Prediction-Web-App",
+      "rel": "MultipleLinearRegression3dcode-1 - app.py",
+      "verdict": "TP-dup",
+      "reason": "Correct split (train_test_split, fit on train, predict on test). Only five discrete features are used (bedrooms, sqft_living, condition, yr_built, yr_renovated); 1,202 distinct feature vectors (1,383 of the 7,205 test rows) also occur in the training split. Counterfactual inflation is negligible (Delta = -0.0009), consistent with duplicated predictor rows rather than a leaky transform.",
+      "evidence": "app.py L16 X = df.iloc[:, [1,3,8,12,13]].values; L33 train_test_split(test_size=1/3, random_state=0); L38 regr.fit(X_train, y_train); L45/L48 evaluate on regr.predict(X_test); fold check: 1,383 test rows equal a train row."
+    },
+    {
+      "repo": "bhanukumardev/health-symptom-predictor",
+      "rel": "ml-model/src/train.py",
+      "verdict": "TP-dup",
+      "reason": "Correct split/protocol. The script falls back to its built-in sample dataset (15 rows: 12 train / 3 test); one of the three test rows duplicates a training row, so removing 'evaluation rows' from the fit changes accuracy from 2/3 to 1.0 (Delta = -0.333) on a three-row test set. Data-level duplication on a toy sample; the magnitude is an artefact of the tiny test set.",
+      "evidence": "train.py L61 df = create_sample_dataset(); L75 train_test_split(test_size=0.2); L91 model.fit(X_train, y_train); L94 model.predict(X_test); flagged event eval_rows_touched=1, hit_mode=hash."
+    },
+    {
+      "repo": "emirhanai/Classification-thanks-to-the-SVM-model-with-7-years-of-ozone-data-with-Machine-Learning",
+      "rel": "svm-ozone-linear.py",
+      "verdict": "TP-dup",
+      "reason": "Correct train/test split and fit. One test row coincides with a training row on the feature subset used (ozone-data.csv has no fully duplicated rows). Data-level duplication. The script later crashes on SVC.predict_proba (no probability=True), which is why quantification is unavailable.",
+      "evidence": "svm-ozone-linear.py L42 model_ozone.fit(X_train, y_train); flagged event eval_rows_touched=1, hit_mode=hash."
+    },
+    {
+      "repo": "emirhanai/Classification-thanks-to-the-SVM-model-with-7-years-of-ozone-data-with-Machine-Learning",
+      "rel": "svm-ozone-rbf.py",
+      "verdict": "TP-dup",
+      "reason": "Same single duplicated row as svm-ozone-linear.py. PCA (line 29) is fitted on X_train only, which is correct; the flagged PCA and SVC events are both caused by the one shared feature row. The script later crashes (predict_proba on SVC).",
+      "evidence": "svm-ozone-rbf.py L29 PCA(n_components=72).fit(X_train); L39 model.fit(model_ozone_2d, y_train); flagged events eval_rows_touched=1, hit_mode=hash."
+    },
+    {
+      "repo": "Aj230910/house-price-prediction-linear-regression",
+      "rel": "train_model.py",
+      "verdict": "TP-dup",
+      "reason": "Textbook split/fit/predict. The three predictors (bedrooms, bathrooms, sqft_living) are coarse: 84% of the 21,613 rows sit in duplicate feature groups and 1,784 distinct feature vectors occur in both splits. Counterfactual inflation is small (Delta = +0.0128), consistent with duplicated predictor rows rather than code leakage.",
+      "evidence": "train_model.py L25 X = df[['bedrooms','bathrooms','sqft_living']]; L32 train_test_split; L40 model.fit(X_train, y_train); L46 predict(X_test); 18,155/21,613 rows in duplicate feature groups."
+    },
+    {
+      "repo": "xdityx/Churn-Mlops-System",
+      "rel": "models/train_baseline.py",
+      "verdict": "TP-dup",
+      "reason": "Pipeline(ColumnTransformer(OneHotEncoder + StandardScaler) + LogisticRegression) fitted on X_train and evaluated on X_test: no leakage. After preprocessing, 15 transformed test rows equal transformed training rows because the raw feature matrix has 40 duplicated rows (the public telco-churn data contains exact feature duplicates). Delta = -7.5e-05, negligible.",
+      "evidence": "train_baseline.py L57-62 Pipeline; L67 train_test_split(stratify=y); L71 pipeline.fit(X_train, y_train); L76-77 predict/predict_proba(X_test); raw X duplicated rows = 40."
+    },
+    {
+      "repo": "JAYASIMMA/Student_performance_Prediction",
+      "rel": "Decision Tree/desicion_classifier.py",
+      "verdict": "TP-dup",
+      "reason": "Correct split and fit; 4 of the 16 test rows duplicate training rows in an 80-row data set (few discrete features). Delta = 0.0.",
+      "evidence": "desicion_classifier.py L26 train_test_split(test_size=0.2); L29 clf.fit(X_train, y_train); L31 predict(X_test); flagged event eval_rows_touched=4, hit_mode=hash."
+    },
+    {
+      "repo": "JAYASIMMA/Student_performance_Prediction",
+      "rel": "Logistic_regression/Logistic_reg.py",
+      "verdict": "TP-dup",
+      "reason": "Sibling script with the same data and split; same 4 duplicated test rows. Delta = 0.0.",
+      "evidence": "Logistic_reg.py L26 train_test_split; L29 model.fit(X_train, y_train); flagged event eval_rows_touched=4, hit_mode=hash."
+    },
+    {
+      "repo": "manimozhijeganathan-art/Student-Performance-Prediction-ML",
+      "rel": "student_performance.py",
+      "verdict": "TP",
+      "reason": "SimpleImputer(strategy='mean') is fitted on the full 6,607-row feature matrix before train_test_split (line 37), so the test rows (1,269) enter the imputation statistics that are then applied to the training data. Classic pre-split imputation leakage. Counterfactual inflation is negligible (Delta = -2e-06) because the imputed columns have few missing values, but the defect is real and is localised on the imputer, not on the model.",
+      "evidence": "student_performance.py L37 X = pd.DataFrame(imputer.fit_transform(X), columns=X.columns); L40 train_test_split; L44 model.fit(X_train, y_train); L47 model.predict(X_test)."
+    }
+  ],
+  "known_misses": [
+    {
+      "repo": "evgpat/streamlit_demo",
+      "rel": "model.py",
+      "verdict": "MISS",
+      "reason": "No held-out set at all: fit_and_save_model(X_df, y_df) fits a RandomForest on all rows and prints accuracy_score(model.predict(X_df), y_df) on the same rows ('Model accuracy is 0.945'). The rows are exactly the fit rows, so the in-sample exclusion rule suppresses the event; the static pass also emits no candidate because the frame is produced by a helper function. This is an evaluation-validity defect (no hold-out) rather than test-set leakage, and is outside the contamination criterion; documented as a limitation."
+    },
+    {
+      "repo": "BlueRingsLabs/no-shortcuts",
+      "rel": "part-1-foundations/02-linear-algebra/labs/lab_02_3_least_squares.py",
+      "verdict": "MISS",
+      "reason": "Teaching lab that compares four least-squares solvers and prints training R^2 (score(X_raw, y) after fit(X_raw, y)); the text states it is training error, not a real evaluation. No held-out rows, same limitation as above."
+    }
+  ]
+}

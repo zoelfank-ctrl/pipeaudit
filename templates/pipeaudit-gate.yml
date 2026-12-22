@@ -1,0 +1,39 @@
+# Template: add this job to a repository that contains your ML pipeline.
+# Replace PIPELINE_PATH with the script that trains and evaluates your model.
+name: PipeAudit leakage gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  pipeaudit:
+    runs-on: ubuntu-latest
+    env:
+      PIPELINE_PATH: my_pipeline.py
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install environment and PipeAudit
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then python -m pip install -r requirements.txt; fi
+          python -m pip install pipeaudit
+      - name: Scan and gate on high-severity leakage
+        run: |
+          pipeaudit scan "$PIPELINE_PATH" --json pipeaudit_scan.json --md pipeaudit_scan.md --fail-on high
+      - name: Quantify (optional, slower)
+        run: |
+          pipeaudit quantify "$PIPELINE_PATH" --metric roc_auc --seeds 0-4 --json pipeaudit_quantify.json
+      - name: Upload audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeaudit-reports
+          path: |
+            pipeaudit_scan.json
+            pipeaudit_scan.md
+            pipeaudit_quantify.json
