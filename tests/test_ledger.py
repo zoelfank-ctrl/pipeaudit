@@ -183,6 +183,12 @@ print(test_auc, cv_auc)
         self.assertEqual(len(r.eval_ids), 100)
         self.assertEqual(len(r.eval_hashes), 0)
 
+    def test_install_hooks_handles_iterative_imputer(self):
+        from pipeaudit import ledger
+
+        ledger.install_hooks()
+        self.assertTrue(ledger._HOOKS_INSTALLED)
+
 
 if __name__ == "__main__":
     unittest.main()

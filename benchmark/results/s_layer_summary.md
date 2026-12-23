@@ -23,7 +23,7 @@
 
 | family | comparable | mean Delta_ref | mean Delta_cf | mean abs err | exact | within 1e-3 |
 |---|---|---|---|---|---|---|
-| duplicate_rows | 20 | 0.02340 | 0.02295 | 0.00000 | 1.0000 | 1.0000 |
+| duplicate_rows | 20 | 0.02325 | 0.02325 | 0.00000 | 1.0000 | 1.0000 |
 | full_data_decomposition | 20 | 0.00025 | 0.00025 | 0.00000 | 1.0000 | 1.0000 |
 | full_data_feature_selection | 80 | 0.00518 | 0.00518 | 0.00000 | 1.0000 | 1.0000 |
 | full_data_imputation | 60 | 0.00011 | 0.00012 | 0.00001 | 0.9833 | 1.0000 |

@@ -109,6 +109,18 @@ class TestGeneratorAndRunner(unittest.TestCase):
         with open(os.path.join(self.tmp, "res.md"), encoding="utf-8") as f:
             self.assertIn("LeakBench S stratum", f.read())
 
+    def test_magnitude_stats_excludes_non_comparable(self):
+        recs = [
+            {"comparable": True, "abs_error": 0.0, "delta_ref": 0.02, "delta_cf": 0.02},
+            {"comparable": False, "abs_error": None, "delta_ref": 0.50, "delta_cf": 0.01},
+        ]
+        st = runner._magnitude_stats(recs)
+        self.assertEqual(st["cases"], 1)
+        self.assertEqual(st["mean_delta_ref"], 0.02)
+        self.assertEqual(st["mean_delta_cf"], 0.02)
+        self.assertEqual(st["positive_delta_ref_rate"], 1.0)
+        self.assertEqual(st["positive_delta_cf_rate"], 1.0)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -109,10 +109,10 @@
           "max_abs_error": 1e-06,
           "exact_rate": 1.0,
           "within_1e-3_rate": 1.0,
-          "mean_delta_ref": 0.023404,
-          "mean_delta_cf": 0.022947,
-          "positive_delta_ref_rate": 0.9,
-          "positive_delta_cf_rate": 0.95
+          "mean_delta_ref": 0.023246,
+          "mean_delta_cf": 0.023246,
+          "positive_delta_ref_rate": 1.0,
+          "positive_delta_cf_rate": 1.0
         }
       },
       "full_data_decomposition": {
@@ -329,10 +329,10 @@
         "max_abs_error": 1e-06,
         "exact_rate": 1.0,
         "within_1e-3_rate": 1.0,
-        "mean_delta_ref": 0.023404,
-        "mean_delta_cf": 0.022947,
-        "positive_delta_ref_rate": 0.9,
-        "positive_delta_cf_rate": 0.95
+        "mean_delta_ref": 0.023246,
+        "mean_delta_cf": 0.023246,
+        "positive_delta_ref_rate": 1.0,
+        "positive_delta_cf_rate": 1.0
       },
       "full_data_decomposition": {
         "cases": 20,

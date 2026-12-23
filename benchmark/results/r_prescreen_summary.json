@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T17:15:27",
- "tool_version": null,
+ "generated_at": "2026-12-23T14:43:13",
+ "tool_version": "0.1.0",
  "funnel": {
   "queries_total": 20,
   "queries_in_frame": 16,
@@ -20,10 +20,26 @@
   "scripts_audited": 98,
   "status_counts": {
    "ok_metric": 24,
-   "missing_dependency": 22,
-   "runtime_error": 17,
    "ok_no_metric": 9,
    "missing_data": 25,
+   "missing_dependency": 22,
+   "runtime_error": 17,
+   "timeout": 1
+  },
+  "status_counts_analysable": {
+   "ok_metric": 23,
+   "ok_no_metric": 0,
+   "missing_data": 4,
+   "missing_dependency": 0,
+   "runtime_error": 4,
+   "timeout": 0
+  },
+  "status_counts_non_analysable": {
+   "ok_metric": 1,
+   "ok_no_metric": 9,
+   "missing_data": 21,
+   "missing_dependency": 22,
+   "runtime_error": 13,
    "timeout": 1
   },
   "analysable_scripts": 31,
@@ -33,7 +49,19 @@
   "flagged_repos": 9,
   "flagged_defect_instances": 22,
   "quantified_ok": 10,
+  "quantified_with_delta": 7,
+  "quantified_no_delta": 3,
   "quantified_error": 4
+ },
+ "provenance_fixes": {
+  "first_pass_flagged_scripts": 22,
+  "first_pass_flagged_repos": 15,
+  "first_pass_defect_instances": 174,
+  "removed_inner_cv_scripts": 3,
+  "removed_insample_scripts": 5,
+  "after_fixes_flagged_scripts": 14,
+  "after_fixes_flagged_repos": 9,
+  "after_fixes_defect_instances": 22
  },
  "adjudication": {
   "TP": {

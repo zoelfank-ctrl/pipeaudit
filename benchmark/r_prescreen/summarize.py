@@ -23,6 +23,8 @@ import datetime as _dt
 import json
 import os
 
+from pipeaudit import __version__ as TOOL_VERSION
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 RESULTS = os.path.join(ROOT, "benchmark", "results")
@@ -85,10 +87,31 @@ def build():
     }
 
     # ---- run outcomes ----------------------------------------------------
+    status_keys = (
+        "ok_metric",
+        "ok_no_metric",
+        "missing_data",
+        "missing_dependency",
+        "runtime_error",
+        "timeout",
+    )
     status_counts = collections.Counter(r["status"] for r in recs)
     analysable = [r for r in recs if g(r, "n_fit_events") >= 1 and g(r, "n_eval_calls") >= 1]
+    non_analysable = [r for r in recs if not (g(r, "n_fit_events") >= 1 and g(r, "n_eval_calls") >= 1)]
+    ana_counts = collections.Counter(r["status"] for r in analysable)
+    non_ana_counts = collections.Counter(r["status"] for r in non_analysable)
+    all_status_keys = list(status_keys) + [k for k in sorted(status_counts) if k not in status_keys]
+    status_counts_analysable = {k: ana_counts.get(k, 0) for k in all_status_keys}
+    status_counts_non_analysable = {k: non_ana_counts.get(k, 0) for k in all_status_keys}
     flagged = [r for r in analysable if r.get("defects")]
     clean_analysable = [r for r in analysable if not r.get("defects")]
+    quantified_ok_recs = [r for r in flagged if r.get("q_status") == "ok"]
+    quantified_with_delta = sum(
+        1
+        for r in quantified_ok_recs
+        if ((r.get("quantification") or {}).get("inflation_total") or {}).get("mean") is not None
+    )
+    quantified_no_delta = len(quantified_ok_recs) - quantified_with_delta
 
     adj_by_key = {(a["repo"], a["rel"]): a for a in adj["scripts"]}
     miss_by_key = {(a["repo"], a["rel"]): a for a in adj.get("known_misses", [])}
@@ -149,19 +172,33 @@ def build():
     # metric availability among flagged / analysable
     summary = {
         "generated_at": _dt.datetime.now().isoformat(timespec="seconds"),
-        "tool_version": run.get("tool_version") or run.get("version"),
+        "tool_version": run.get("tool_version") or run.get("version") or TOOL_VERSION,
         "funnel": funnel,
         "run": {
             "scripts_audited": len(recs),
-            "status_counts": dict(status_counts),
+            "status_counts": {k: status_counts.get(k, 0) for k in all_status_keys},
+            "status_counts_analysable": status_counts_analysable,
+            "status_counts_non_analysable": status_counts_non_analysable,
             "analysable_scripts": len(analysable),
             "analysable_repos": len({r["repo"] for r in analysable}),
             "clean_analysable_scripts": len(clean_analysable),
             "flagged_scripts": len(flagged),
             "flagged_repos": len({r["repo"] for r in flagged}),
             "flagged_defect_instances": sum(len(r["defects"]) for r in flagged),
-            "quantified_ok": sum(1 for r in flagged if r.get("q_status") == "ok"),
+            "quantified_ok": len(quantified_ok_recs),
+            "quantified_with_delta": quantified_with_delta,
+            "quantified_no_delta": quantified_no_delta,
             "quantified_error": sum(1 for r in flagged if r.get("q_status") == "error"),
+        },
+        "provenance_fixes": {
+            "first_pass_flagged_scripts": 22,
+            "first_pass_flagged_repos": 15,
+            "first_pass_defect_instances": 174,
+            "removed_inner_cv_scripts": 3,
+            "removed_insample_scripts": 5,
+            "after_fixes_flagged_scripts": len(flagged),
+            "after_fixes_flagged_repos": len({r["repo"] for r in flagged}),
+            "after_fixes_defect_instances": sum(len(r["defects"]) for r in flagged),
         },
         "adjudication": verdicts,
         "flagged": rows,
@@ -220,7 +257,12 @@ def build():
     a(f"- analysable scripts (at least one fit event and one evaluation call): **{summary['run']['analysable_scripts']}** in {summary['run']['analysable_repos']} repositories")
     a(f"- flagged scripts: **{summary['run']['flagged_scripts']}** in {summary['run']['flagged_repos']} repositories ({summary['run']['flagged_defect_instances']} defect instances)")
     a(f"- clean analysable scripts: **{summary['run']['clean_analysable_scripts']}**")
-    a(f"- counterfactual quantification succeeded for {summary['run']['quantified_ok']} of the flagged scripts ({summary['run']['quantified_error']} failed: missing data file, crash after the run, or timeout)")
+    a(
+        f"- counterfactual quantification completed (`q_status == \"ok\"`) for {summary['run']['quantified_ok']} of the "
+        f"{summary['run']['flagged_scripts']} flagged scripts: {summary['run']['quantified_with_delta']} returned a "
+        f"numeric counterfactual Delta and {summary['run']['quantified_no_delta']} completed with no numeric Delta "
+        f"(`inflation_total.mean` is null); {summary['run']['quantified_error']} failed (missing data file, crash after the run, or timeout)"
+    )
     a("")
     a("## 3. Manual adjudication of flagged scripts")
     a("")
@@ -276,7 +318,7 @@ def build():
 
 LIMITATIONS = [
     "The prescreen is a pilot, not the final R stratum: 16 application-oriented queries, 335 pinned repositories, 98 candidate scripts, 31 analysable scripts. It is not a random sample of public ML code and prevalence must not be extrapolated beyond this frame.",
-    "The audit machine had scikit-learn, imbalanced-learn, numpy, pandas, scipy, matplotlib, seaborn, joblib installed; 22 of the 98 scripts were skipped for missing dependencies (torch, xgboost, lightgbm, statsmodels, old sklearn APIs) and 25 for missing data files. Both classes are excluded from the analysable set rather than audited.",
+    "The audit machine had scikit-learn, imbalanced-learn, numpy, pandas, scipy, matplotlib, seaborn, joblib installed; 22 of the 98 scripts were skipped for missing dependencies (torch, xgboost, lightgbm, statsmodels, old sklearn APIs), and 25 hit missing data files (21 of the 25 missing_data scripts were excluded from the analysable set while 4 emitted a fit-and-evaluation pair before failing on a later file).",
     "Each script was run once with seed 0 (`PIPE_AUDIT_SEED=0`); scripts with unseeded randomness give slightly different metric values between runs.",
     "A 45 s wall-clock timeout per script excludes heavy cross-validation labs (1 script in the reported run). Timeouts are load-dependent, so the audited/analysable counts can move by one or two scripts between re-runs on a loaded machine.",
     "Row identity for pandas inputs relies on content hashes. Identical feature rows between the training and the evaluation split (common in coarse tabular data such as house prices or student scores) are reported as overlap although the pipeline code is correct; this is classified as TP-dup, not as code leakage. Content hashes are not comparable across different feature spaces, so a transform applied to a different feature block than the one used by the model is not matched.",

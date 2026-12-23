@@ -177,9 +177,10 @@ def _prf(tp, fp, fn):
 
 
 def _magnitude_stats(recs):
-    errs = [r["abs_error"] for r in recs if r["abs_error"] is not None]
-    refs = [r["delta_ref"] for r in recs if r["delta_ref"] is not None]
-    cfs = [r["delta_cf"] for r in recs if r["delta_cf"] is not None]
+    comp = [r for r in recs if r.get("comparable") and r["abs_error"] is not None]
+    errs = [r["abs_error"] for r in comp]
+    refs = [r["delta_ref"] for r in comp if r["delta_ref"] is not None]
+    cfs = [r["delta_cf"] for r in comp if r["delta_cf"] is not None]
     if not errs:
         return {"cases": 0}
     return {

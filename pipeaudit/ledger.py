@@ -728,11 +728,16 @@ def install_hooks() -> None:
         return
     # estimators / transformers from the semantics registry
     for module_name, specs in semantics.registry_by_module().items():
+        if module_name == "sklearn.impute":
+            _safe_import("sklearn.experimental.enable_iterative_imputer")
         mod = _safe_import(module_name)
         if mod is None:
             continue
         for spec in specs:
-            cls = getattr(mod, spec.name, None)
+            try:
+                cls = getattr(mod, spec.name, None)
+            except ImportError:
+                continue
             if cls is None:
                 continue
             _patch_method(cls, "fit", _wrap_fit)

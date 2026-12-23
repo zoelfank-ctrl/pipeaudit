@@ -1,6 +1,6 @@
 # LeakBench R stratum - real-repository prescreen (pilot)
 
-Generated 2026-12-22T17:15:27 by `python -m benchmark.r_prescreen.summarize`.
+Generated 2026-12-23T14:43:13 by `python -m benchmark.r_prescreen.summarize`.
 
 ## 1. Sampling funnel
 
@@ -29,7 +29,7 @@ Generated 2026-12-22T17:15:27 by `python -m benchmark.r_prescreen.summarize`.
 - analysable scripts (at least one fit event and one evaluation call): **31** in 22 repositories
 - flagged scripts: **14** in 9 repositories (22 defect instances)
 - clean analysable scripts: **17**
-- counterfactual quantification succeeded for 10 of the flagged scripts (4 failed: missing data file, crash after the run, or timeout)
+- counterfactual quantification completed (`q_status == "ok"`) for 10 of the 14 flagged scripts: 7 returned a numeric counterfactual Delta and 3 completed with no numeric Delta (`inflation_total.mean` is null); 4 failed (missing data file, crash after the run, or timeout)
 
 ## 3. Manual adjudication of flagged scripts
 
@@ -97,7 +97,7 @@ Every script flagged by PipeAudit in the R-stratum prescreen was read by a human
 ## 5. Limitations
 
 - The prescreen is a pilot, not the final R stratum: 16 application-oriented queries, 335 pinned repositories, 98 candidate scripts, 31 analysable scripts. It is not a random sample of public ML code and prevalence must not be extrapolated beyond this frame.
-- The audit machine had scikit-learn, imbalanced-learn, numpy, pandas, scipy, matplotlib, seaborn, joblib installed; 22 of the 98 scripts were skipped for missing dependencies (torch, xgboost, lightgbm, statsmodels, old sklearn APIs) and 25 for missing data files. Both classes are excluded from the analysable set rather than audited.
+- The audit machine had scikit-learn, imbalanced-learn, numpy, pandas, scipy, matplotlib, seaborn, joblib installed; 22 of the 98 scripts were skipped for missing dependencies (torch, xgboost, lightgbm, statsmodels, old sklearn APIs), and 25 hit missing data files (21 of the 25 missing_data scripts were excluded from the analysable set while 4 emitted a fit-and-evaluation pair before failing on a later file).
 - Each script was run once with seed 0 (`PIPE_AUDIT_SEED=0`); scripts with unseeded randomness give slightly different metric values between runs.
 - A 45 s wall-clock timeout per script excludes heavy cross-validation labs (1 script in the reported run). Timeouts are load-dependent, so the audited/analysable counts can move by one or two scripts between re-runs on a loaded machine.
 - Row identity for pandas inputs relies on content hashes. Identical feature rows between the training and the evaluation split (common in coarse tabular data such as house prices or student scores) are reported as overlap although the pipeline code is correct; this is classified as TP-dup, not as code leakage. Content hashes are not comparable across different feature spaces, so a transform applied to a different feature block than the one used by the model is not matched.
