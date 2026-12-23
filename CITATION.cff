@@ -6,7 +6,7 @@ authors:
   - name: "The PipeAudit Authors"
 version: 0.1.0
 license: MIT
-repository-code: "https://github.com/pipeaudit/pipeaudit"
+repository-code: "https://github.com/zoelfank-ctrl/pipeaudit"
 keywords:
   - data leakage
   - reproducibility
