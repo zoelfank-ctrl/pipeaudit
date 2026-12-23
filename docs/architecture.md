@@ -83,10 +83,14 @@ After the run:
 
 Consequences: a script that evaluates only on the rows it fitted is not
 reported (no held-out evaluation at all — an evaluation-validity defect, not
-test-set leakage), and evaluation rows are unioned over the whole run, so
-rolling-origin workflows can be flagged when a later model is trained on the
-block an earlier model was tested on. Both are listed as known limitations in
-the README; the R-stratum prescreen quantifies them on real repositories.
+test-set leakage), and evaluation rows are unioned over the whole run. Two
+consequences follow from the global union: a rolling-origin workflow can be
+flagged when a later model is trained on the block an earlier model was
+tested on, and an explicit user-level K-fold loop is flagged because every
+fold's training rows are prediction rows of the other folds. All three are
+listed as known limitations in the README; the R-stratum prescreen
+quantifies them on real repositories and left fold-aware evaluation sets
+for the next release.
 
 Deduplicated defects group events by `(operator, file, line)` and keep the
 maximum touched count and the number of occurrences.
